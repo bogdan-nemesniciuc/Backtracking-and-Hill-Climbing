@@ -1,0 +1,11 @@
+# Ignoram folderul mediului virtual (foarte important!)
+venv/
+.venv/
+env/
+
+# Ignoram fisierele temporare generate de Python
+__pycache__/
+*.pyc
+
+# (Optional) Daca nu vrei sa urci poza cu graficul, decomenteaza linia de mai jos:
+# *.png
